@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Law Firm Website</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Slick CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- Topbar -->
+<div class="topbar text-center text-md-start">
+    <div class="container d-flex justify-content-center justify-content-md-start">
+        <a href="tel:+123456789"><i class="fas fa-phone"></i> +1 234 567 890</a>
+        <a href="mailto:info@lawfirm.com"><i class="fas fa-envelope"></i> info@lawfirm.com</a>
+        <a href="#"><i class="fas fa-map-marker-alt"></i> 123 Law St, City</a>
+    </div>
+</div>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+
+        <!-- Logo -->
+        <a class="navbar-brand fw-bold text-warning" href="index.html">
+            LawFirm
+        </a>
+
+        <!-- Mobile Toggle -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu Items -->
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html#about">About</a>
+                </li>
+
+                <!-- Dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="servicesDropdown" role="button"
+                       data-bs-toggle="dropdown" aria-expanded="false">
+                        Our Services
+                    </a>
+
+                    <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+                        <li><a class="dropdown-item" href="immigration.html">Immigration</a></li>
+                        <li><a class="dropdown-item" href="wills-and-probate.html">Wills & Probate</a></li>
+                        <li><a class="dropdown-item" href="conveyancing.html">Conveyancing</a></li>
+                        <li><a class="dropdown-item" href="commercial.html">Commercial & Business</a></li>
+                        <li><a class="dropdown-item" href="civil.html">Civil Litigation</a></li>
+                        <li><a class="dropdown-item" href="family.html">Family Law</a></li>
+                        <li><a class="dropdown-item" href="charity.html">Charity</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html#team">Team</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html#success-story">Success Story</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html#testimonials">Testimonial</a>
+                </li>
+
+                <!-- Fees page -->
+                <li class="nav-item">
+                    <a class="nav-link active" href="fees.html">Fees</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html#contact">Contact Us</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!-- Professional Breadcrumb -->
+<section class="breadcrumb-section py-5" style="
+    background: linear-gradient(rgba(28,28,28,0.7), rgba(28,28,28,0.7)), url('assets/images/breadcrumb-bg.jpg') no-repeat center center;
+    background-size: cover;
+">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb justify-content-center mb-0">
+                <li class="breadcrumb-item"><a href="index.html" class="text-white fw-bold">Home</a></li>
+                <li class="breadcrumb-item active text-warning fw-bold" aria-current="page">Wills & Probate</li>
+            </ol>
+        </nav>
+        <h1 class="text-center text-white mt-3 fw-bold">Wills & Probate</h1>
+        <p class="text-center text-light mb-0">Transparent and detailed information about our legal fees and disbursements</p>
+    </div>
+</section>
+
+<!-- Wills & Probate Section -->
+<section id="wills" class="py-5" style="background-color: #1c1c2c;">
+    <div class="container">
+        <!-- Section Title -->
+        <div class="text-center mb-5">
+            <h2 class="text-warning fw-bold">Wills & Probate Services</h2>
+            <p class="text-light">Professional guidance to manage your estate, create wills, and handle probate matters efficiently</p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Services Description -->
+            <div class="col-lg-6">
+                <div class="p-4 rounded shadow-lg bg-dark">
+                    <h5 class="text-warning fw-bold mb-3">Our Services</h5>
+                    <ul class="list-unstyled text-light">
+                        <li class="mb-3">
+                            <strong>Will Drafting & Review</strong>
+                            <p class="mb-0">Preparing, reviewing, and updating wills to ensure your estate is distributed according to your wishes.</p>
+                        </li>
+                        <li class="mb-3">
+                            <strong>Probate Application</strong>
+                            <p class="mb-0">Assisting with probate applications, executor guidance, and submitting all necessary legal documents to the court.</p>
+                        </li>
+                        <li class="mb-3">
+                            <strong>Estate Administration</strong>
+                            <p class="mb-0">Managing and distributing assets, dealing with creditors, and handling estate accounts efficiently.</p>
+                        </li>
+                        <li class="mb-3">
+                            <strong>Trust & Inheritance Planning</strong>
+                            <p class="mb-0">Providing advice on trusts, inheritance tax planning, and strategies to protect family wealth.</p>
+                        </li>
+                        <li class="mb-3">
+                            <strong>Dispute Resolution</strong>
+                            <p class="mb-0">Representation in will disputes, contested probate, and mediation to resolve conflicts effectively.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Fees Table -->
+            <div class="col-lg-6">
+                <div class="p-4 rounded shadow-lg bg-dark">
+                    <h5 class="text-warning fw-bold mb-3">Our Fees</h5>
+                    <table class="table table-dark table-striped text-light align-middle">
+                        <thead>
+                            <tr>
+                                <th>Service</th>
+                                <th>Fee (£)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Simple Will Drafting</td>
+                                <td>250 - 400</td>
+                            </tr>
+                            <tr>
+                                <td>Mirror / Complex Will</td>
+                                <td>400 - 700</td>
+                            </tr>
+                            <tr>
+                                <td>Probate Application & Executor Support</td>
+                                <td>800 - 1500</td>
+                            </tr>
+                            <tr>
+                                <td>Estate Administration</td>
+                                <td>1000 - 2000</td>
+                            </tr>
+                            <tr>
+                                <td>Trust & Inheritance Planning</td>
+                                <td>500 - 1200</td>
+                            </tr>
+                            <tr>
+                                <td>Will Dispute Resolution</td>
+                                <td>1200 - 2500</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="text-light small mt-2"><em>Note: Fees are indicative and may vary depending on the complexity of the case. VAT not charged.</em></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Footer -->
+<footer class="bg-dark text-light pt-5" style="background: linear-gradient(135deg, #1b1b1b, #2c2f3b);">
+    <div class="container">
+        <div class="row">
+
+            <!-- About / Logo -->
+            <div class="col-md-4 mb-4">
+                <a class="navbar-brand fw-bold text-warning mb-2 d-block fs-4" href="index.html">
+                    LawFirm
+                </a>
+                <p class="small text-light-50">
+                    Providing expert legal solutions with integrity and professionalism. Your trusted partner in immigration, conveyancing, and business law.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-md-4 mb-4">
+                <h5 class="text-white mb-3">Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="index.html#about" class="text-light text-decoration-none footer-link">About Us</a></li>
+                    <li><a href="index.html#services" class="text-light text-decoration-none footer-link">Our Services</a></li>
+                    <li><a href="index.html#team" class="text-light text-decoration-none footer-link">Team</a></li>
+                    <li><a href="fees.html" class="text-light text-decoration-none footer-link">Fees</a></li>
+                    <li><a href="index.html#contact" class="text-light text-decoration-none footer-link">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-md-4 mb-4">
+                <h5 class="text-white mb-3">Contact Us</h5>
+                <p class="mb-1"><i class="fas fa-map-marker-alt me-2"></i>123 Law St, City</p>
+                <p class="mb-1"><i class="fas fa-phone me-2"></i>+1 234 567 890</p>
+                <p class="mb-1"><i class="fas fa-envelope me-2"></i>info@lawfirm.com</p>
+
+                <!-- Social Media -->
+                <div class="mt-3">
+                    <a href="#" class="text-light fs-5 me-3 footer-social"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-light fs-5 me-3 footer-social"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-light fs-5 me-3 footer-social"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="text-light fs-5 footer-social"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <hr class="border-secondary">
+
+        <div class="text-center py-3 small text-light-50">
+            &copy; 2025 LawFirm. All Rights Reserved. Designed & Developed by 
+            <a href="#" class="text-warning text-decoration-none">Your Company</a>
+        </div>
+
+        <!-- Back to Top Button -->
+        <div class="text-center mt-2">
+            <a href="#top" class="btn btn-warning btn-sm rounded-pill">
+                <i class="fas fa-arrow-up me-1"></i> Back to Top
+            </a>
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+
+<!-- Slick JS -->
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+
+<script>
+
+    // Fade in sections and elements when scrolling
+    function checkVisibility() {
+        $('section, .fade-in-element').each(function(i) {
+            var top_of_element = $(this).offset().top;
+            var bottom_of_window = $(window).scrollTop() + $(window).height();
+            if (bottom_of_window > top_of_element + 50) {
+                var el = $(this);
+                setTimeout(function() {
+                    el.addClass('visible');
+                }, i * 150); // stagger 150ms
+            }
+        });
+    }
+
+    checkVisibility(); // initial
+    $(window).scroll(checkVisibility);
+
+    document.addEventListener("DOMContentLoaded", function() {
+        // Check if URL has hash (from another page)
+        if (window.location.hash) {
+            const target = document.querySelector(window.location.hash);
+            if (target) {
+                setTimeout(() => {
+                    target.scrollIntoView({ behavior: "smooth" });
+                }, 100); // slight delay for page render
+            }
+        }
+    });
+</script>
+</html>

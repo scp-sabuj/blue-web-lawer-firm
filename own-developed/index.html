@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Law Firm Website</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Slick CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- Topbar -->
+<div class="topbar text-center text-md-start">
+    <div class="container d-flex justify-content-center justify-content-md-start">
+        <a href="tel:+123456789"><i class="fas fa-phone"></i> +1 234 567 890</a>
+        <a href="mailto:info@lawfirm.com"><i class="fas fa-envelope"></i> info@lawfirm.com</a>
+        <a href="#"><i class="fas fa-map-marker-alt"></i> 123 Law St, City</a>
+    </div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+
+        <!-- Logo -->
+        <a class="navbar-brand fw-bold text-warning" href="index.html">
+            LawFirm
+        </a>
+
+        <!-- Mobile Toggle -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu Items -->
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html#homeCarousel">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html#about">About</a>
+                </li>
+
+                <!-- Dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="servicesDropdown" role="button"
+                       data-bs-toggle="dropdown" aria-expanded="false">
+                        Our Services
+                    </a>
+
+                    <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+                        <li><a class="dropdown-item" href="immigration.html">Immigration</a></li>
+                        <li><a class="dropdown-item" href="wills-and-probate.html">Wills & Probate</a></li>
+                        <li><a class="dropdown-item" href="conveyancing.html">Conveyancing</a></li>
+                        <li><a class="dropdown-item" href="commercial.html">Commercial & Business</a></li>
+                        <li><a class="dropdown-item" href="civil.html">Civil Litigation</a></li>
+                        <li><a class="dropdown-item" href="family.html">Family Law</a></li>
+                        <li><a class="dropdown-item" href="charity.html">Charity</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html#team">Team</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html#success-story">Success Story</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html#testimonials">Testimonial</a>
+                </li>
+
+                <!-- Fees page -->
+                <li class="nav-item">
+                    <a class="nav-link" href="fees.html">Fees</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html#contact">Contact Us</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+
+
+<div id="homeCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000" style="height:100vh;">
+    <div class="carousel-inner h-100">
+        <!-- Slide 1 -->
+        <div class="carousel-item active h-100">
+            <img src="assets/images/banner/1.jpg" class="d-block w-100 h-100 carousel-img" alt="Legal Books">
+            <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100 text-center">
+                <h1 class="display-4 fw-bold caption-title">Professional Legal Solutions</h1>
+                <p class="lead caption-text">Your trusted partner in law.</p>
+            </div>
+        </div>
+        <!-- Slide 2 -->
+        <div class="carousel-item h-100">
+            <img src="assets/images/banner/2.jpg" class="d-block w-100 h-100 carousel-img" alt="Legal Consultation">
+            <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100 text-center">
+                <h1 class="display-4 fw-bold caption-title">Experienced Legal Team</h1>
+                <p class="lead caption-text">Experts ready to guide you.</p>
+            </div>
+        </div>
+        <!-- Slide 3 -->
+        <div class="carousel-item h-100">
+            <img src="assets/images/banner/3.jpg" class="d-block w-100 h-100 carousel-img" alt="Scales of Justice">
+            <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100 text-center">
+                <h1 class="display-4 fw-bold caption-title">Trusted Legal Advice</h1>
+                <p class="lead caption-text">Delivering justice with integrity.</p>
+            </div>
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#homeCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#homeCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<!-- About Us Section -->
+<section id="about" class="py-5" style="background-color: #0d1117; color: #f5f5f5;">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <!-- Image -->
+            <div class="col-md-5 mb-4 mb-md-0">
+                <div class="about-img-wrapper" style="overflow: hidden; border-radius: 12px;">
+                    <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216"
+                         alt="About Our Firm"
+                         class="img-fluid about-img">
+                </div>
+            </div>
+
+            <!-- Text Content -->
+            <div class="col-md-7">
+                <h2 class="fw-bold" style="color: #ffc107;">About Our Firm</h2>
+                <hr style="border-top: 2px solid #ffc107; width: 60px; margin-left: 0;">
+
+                <p class="mt-4" style="line-height: 1.8;">
+                    At <strong>Your Law Firm Name</strong>, we are committed to providing exceptional legal services
+                    with professionalism, integrity, and a client-focused approach. With years of experience across a wide range
+                    of practice areas, our dedicated team of solicitors works tirelessly to deliver practical, effective,
+                    and result-driven legal solutions.
+                </p>
+
+                <p style="line-height: 1.8;">
+                    We believe every client deserves personalized attention. From your first consultation to the final resolution
+                    of your matter, we ensure clear communication, honest guidance, and a strong legal strategy tailored to your
+                    needs. Whether you are dealing with immigration challenges, property matters, commercial disputes, or family
+                    issues, we stand beside you at every step.
+                </p>
+
+                <ul class="mt-3" style="line-height: 1.9;">
+                    <li>Client-focused advice and representation</li>
+                    <li>Experienced team across multiple legal sectors</li>
+                    <li>Transparent communication and ethical practice</li>
+                    <li>Dedicated to achieving the best possible outcomes</li>
+                </ul>
+
+                <a href="#contact" class="btn btn-warning mt-4 px-4 py-2 fw-bold"
+                   style="border-radius: 30px;">
+                    Book a Consultation
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+<!-- Services Section -->
+<section class="services py-5">
+    <div class="container">
+        <div class="section-title">
+            <h2>Our Services</h2>
+            <p>We provide professional legal services in multiple areas</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card text-center p-3">
+                    <i class="fas fa-passport fa-3x mb-3"></i>
+                    <h5>Immigration</h5>
+                    <p>Guiding you through immigration laws and visas.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-center p-3">
+                    <i class="fas fa-balance-scale fa-3x mb-3"></i>
+                    <h5>Wills & Probate</h5>
+                    <p>Assisting with wills, trusts, and probate services.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-center p-3">
+                    <i class="fas fa-building fa-3x mb-3"></i>
+                    <h5>Conveyancing</h5>
+                    <p>Helping you transfer property with ease.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Team Section -->
+<section id="team" class="py-5 bg-dark text-light">
+    <div class="container">
+        <div class="section-title text-center mb-5">
+            <h2 class="fw-bold text-warning">Meet Our Team</h2>
+            <p>Our dedicated legal experts are here to serve you</p>
+        </div>
+        <div class="team-slider">
+            <!-- Team Member 1 -->
+            <div class="team-card text-center p-4 bg-secondary rounded shadow-lg">
+                <img src="assets/images/teams/1.jpg" class="img-fluid rounded-circle mb-3 team-img" alt="John Doe">
+                <h5 class="fw-bold mb-1">John Doe</h5>
+                <p class="text-warning mb-2">Senior Lawyer</p>
+                <p>Specializes in corporate law and business litigation with 15+ years of experience.</p>
+                <div class="team-socials d-flex justify-content-center gap-3 mt-3">
+                    <a href="#" class="text-light"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-light"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-light"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <!-- Team Member 2 -->
+            <div class="team-card text-center p-4 bg-secondary rounded shadow-lg">
+                <img src="assets/images/teams/2.jpg" class="img-fluid rounded-circle mb-3 team-img" alt="Jane Smith">
+                <h5 class="fw-bold mb-1">Jane Smith</h5>
+                <p class="text-warning mb-2">Immigration Specialist</p>
+                <p>Expert in immigration law, guiding clients through visas, residency, and compliance.</p>
+                <div class="team-socials d-flex justify-content-center gap-3 mt-3">
+                    <a href="#" class="text-light"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-light"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-light"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <!-- Team Member 3 -->
+            <div class="team-card text-center p-4 bg-secondary rounded shadow-lg">
+                <img src="assets/images/teams/3.jpg" class="img-fluid rounded-circle mb-3 team-img" alt="Michael Brown">
+                <h5 class="fw-bold mb-1">Michael Brown</h5>
+                <p class="text-warning mb-2">Family Law Expert</p>
+                <p>Handles family law cases with care and professionalism, focusing on client satisfaction.</p>
+                <div class="team-socials d-flex justify-content-center gap-3 mt-3">
+                    <a href="#" class="text-light"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-light"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-light"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <!-- Team Member 4 -->
+            <div class="team-card text-center p-4 bg-secondary rounded shadow-lg">
+                <img src="assets/images/teams/4.jpg" class="img-fluid rounded-circle mb-3 team-img" alt="Emily White">
+                <h5 class="fw-bold mb-1">Emily White</h5>
+                <p class="text-warning mb-2">Criminal Defense Lawyer</p>
+                <p>Experienced in criminal law, providing strong defense and legal representation.</p>
+                <div class="team-socials d-flex justify-content-center gap-3 mt-3">
+                    <a href="#" class="text-light"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-light"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-light"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <!-- Team Member 5 -->
+            <div class="team-card text-center p-4 bg-secondary rounded shadow-lg">
+                <img src="assets/images/teams/5.jpg" class="img-fluid rounded-circle mb-3 team-img" alt="Michael Brown">
+                <h5 class="fw-bold mb-1">Michael Brown</h5>
+                <p class="text-warning mb-2">Family Law Expert</p>
+                <p>Handles family law cases with care and professionalism, focusing on client satisfaction.</p>
+                <div class="team-socials d-flex justify-content-center gap-3 mt-3">
+                    <a href="#" class="text-light"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-light"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-light"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <!-- Add more team members similarly -->
+        </div>
+    </div>
+</section>
+
+
+<section id="success-story" class="py-5 dark-section">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title text-white">Success Stories</h2>
+            <p class="section-subtitle text-light">
+                Real achievements and client experiences that reflect our commitment to excellence.
+            </p>
+        </div>
+
+        <div class="timeline-wrapper">
+            <div class="timeline" id="storyList">
+
+                <!-- Story Items (You can put 20+) -->
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <div class="timeline-content">
+                        <h4>Immigration Appeal Granted</h4>
+                        <p>
+                            Client faced repeated visa refusals. We created a strong appeal that won the case.
+                        </p>
+                        <span class="timeline-date">2024</span>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <div class="timeline-content">
+                        <h4>Commercial License Approved</h4>
+                        <p>
+                            All documentation handled efficiently, leading to quick business approval.
+                        </p>
+                        <span class="timeline-date">2023</span>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <div class="timeline-content">
+                        <h4>Property Dispute Settled</h4>
+                        <p>
+                            Resolved a long-standing land dispute through expert negotiation.
+                        </p>
+                        <span class="timeline-date">2022</span>
+                    </div>
+                </div>
+
+                <!-- Add more stories below (unlimited) -->
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <div class="timeline-content">
+                        <h4>Deportation Order Cancelled</h4>
+                        <p>
+                            Successfully defended client against removal proceedings with strong evidence.
+                        </p>
+                        <span class="timeline-date">2021</span>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <div class="timeline-content">
+                        <h4>Company Acquisition Support</h4>
+                        <p>
+                            Guided a corporate client through a smooth and compliant acquisition process.
+                        </p>
+                        <span class="timeline-date">2020</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section id="testimonials" class="py-5 testimonial-section">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title text-white">What Our Clients Say</h2>
+            <p class="section-subtitle text-light">
+                Trusted by individuals and businesses for reliable and result-driven services.
+            </p>
+        </div>
+
+        <!-- Slick Slider Wrapper -->
+        <div class="testimonial-slider">
+
+            <!-- Testimonial 1 -->
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <p>
+                        “Their professionalism and dedication truly exceeded my expectations.
+                        My immigration matter was handled smoothly and successfully.”
+                    </p>
+                </div>
+                <div class="testimonial-client">
+                    <img src="https://via.placeholder.com/80" alt="">
+                    <div>
+                        <h5>Rahim Uddin</h5>
+                        <span>Immigration Client</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <p>
+                        “They guided me through a difficult business dispute with confidence.
+                        Their expertise saved my company from major losses.”
+                    </p>
+                </div>
+                <div class="testimonial-client">
+                    <img src="https://via.placeholder.com/80" alt="">
+                    <div>
+                        <h5>Sarah Ahmed</h5>
+                        <span>Business Client</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <p>
+                        “Very professional service. Our property issue was resolved faster 
+                        than we expected. Truly grateful for their support.”
+                    </p>
+                </div>
+                <div class="testimonial-client">
+                    <img src="https://via.placeholder.com/80" alt="">
+                    <div>
+                        <h5>Michael Brown</h5>
+                        <span>Property Client</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Add Unlimited Testimonials -->
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <p>
+                        “Excellent team. They handle legal matters with clarity and confidence.”
+                    </p>
+                </div>
+                <div class="testimonial-client">
+                    <img src="https://via.placeholder.com/80" alt="">
+                    <div>
+                        <h5>Jason Smith</h5>
+                        <span>Client</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+<!-- Partners Section -->
+<section class="partners py-5 bg-dark text-light">
+    <div class="container">
+        <div class="section-title text-center mb-4">
+            <h2 class="fw-bold text-warning">Our Partners</h2>
+        </div>
+        <div class="partners-slider">
+            <div class="partner-item"><img src="assets/images/partners/apple.png" alt="Apple"></div>
+            <div class="partner-item"><img src="assets/images/partners/bridgestone.png" alt="Bridgestone"></div>
+            <div class="partner-item"><img src="assets/images/partners/facebook.png" alt="Facebook"></div>
+            <div class="partner-item"><img src="assets/images/partners/ibm.png" alt="IBM"></div>
+            <div class="partner-item"><img src="assets/images/partners/instagram-2.png" alt="Instagram"></div>
+            <div class="partner-item"><img src="assets/images/partners/whatsapp.png" alt="WhatsApp"></div>
+            <div class="partner-item"><img src="assets/images/partners/youtube-2.png" alt="YouTube"></div>
+            <!-- Add more logos as needed -->
+        </div>
+    </div>
+</section>
+
+
+
+
+<!-- Contact Section -->
+<section id="contact" class="py-5" style="background-color: #1a1a2e;">
+    <div class="container">
+        <!-- Section Title -->
+        <div class="text-center mb-5">
+            <h2 class="text-warning fw-bold">Contact Us</h2>
+            <p class="text-light">
+                Have questions? Reach out to our team of legal experts. We are here to guide you.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Contact Info -->
+            <div class="col-lg-5">
+                <div class="p-4 rounded shadow-lg bg-dark">
+                    <h5 class="text-warning fw-bold mb-4">Get in Touch</h5>
+                    <p class="mb-2"><i class="fas fa-map-marker-alt me-2 text-warning"></i>123 Law St, City</p>
+                    <p class="mb-2"><i class="fas fa-phone me-2 text-warning"></i>+1 234 567 890</p>
+                    <p class="mb-2"><i class="fas fa-envelope me-2 text-warning"></i>info@lawfirm.com</p>
+
+                    <h6 class="text-warning mt-4 mb-3">Follow Us</h6>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-light fs-5 social-hover"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-light fs-5 social-hover"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-light fs-5 social-hover"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="text-light fs-5 social-hover"><i class="fab fa-instagram"></i></a>
+                    </div>
+
+                    <!-- Google Map -->
+                    <div class="mt-4 rounded overflow-hidden shadow-sm">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.907276524227!2d90.39478211543179!3d23.780887094600385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c7823e9a6fbd%3A0x4c1c21d9c1b2b8ff!2sDhaka!5e0!3m2!1sen!2sbd!4v1699852997420!5m2!1sen!2sbd" 
+                            width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="col-lg-7">
+                <div class="p-5 rounded shadow-lg bg-dark">
+                    <h5 class="text-warning fw-bold mb-4">Send Us a Message</h5>
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <input type="text" class="form-control form-dark" placeholder="Your Name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="email" class="form-control form-dark" placeholder="Your Email" required>
+                            </div>
+                        </div>
+                        <div class="mb-3 mt-3">
+                            <input type="text" class="form-control form-dark" placeholder="Subject" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control form-dark" rows="5" placeholder="Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-warning w-100 fw-bold">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- Footer -->
+<footer class="bg-dark text-light pt-5" style="background: linear-gradient(135deg, #1b1b1b, #2c2f3b);">
+    <div class="container">
+        <div class="row">
+
+            <!-- About / Logo -->
+            <div class="col-md-4 mb-4">
+                <a class="navbar-brand fw-bold text-warning mb-2 d-block fs-4" href="index.html">
+                    LawFirm
+                </a>
+                <p class="small text-light-50">
+                    Providing expert legal solutions with integrity and professionalism. Your trusted partner in immigration, conveyancing, and business law.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-md-4 mb-4">
+                <h5 class="text-white mb-3">Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="index.html#about" class="text-light text-decoration-none footer-link">About Us</a></li>
+                    <li><a href="index.html#services" class="text-light text-decoration-none footer-link">Our Services</a></li>
+                    <li><a href="index.html#team" class="text-light text-decoration-none footer-link">Team</a></li>
+                    <li><a href="fees.html" class="text-light text-decoration-none footer-link">Fees</a></li>
+                    <li><a href="index.html#contact" class="text-light text-decoration-none footer-link">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-md-4 mb-4">
+                <h5 class="text-white mb-3">Contact Us</h5>
+                <p class="mb-1"><i class="fas fa-map-marker-alt me-2"></i>123 Law St, City</p>
+                <p class="mb-1"><i class="fas fa-phone me-2"></i>+1 234 567 890</p>
+                <p class="mb-1"><i class="fas fa-envelope me-2"></i>info@lawfirm.com</p>
+
+                <!-- Social Media -->
+                <div class="mt-3">
+                    <a href="#" class="text-light fs-5 me-3 footer-social"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-light fs-5 me-3 footer-social"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-light fs-5 me-3 footer-social"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="text-light fs-5 footer-social"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <hr class="border-secondary">
+
+        <div class="text-center py-3 small text-light-50">
+            &copy; 2025 LawFirm. All Rights Reserved. Designed & Developed by 
+            <a href="#" class="text-warning text-decoration-none">Your Company</a>
+        </div>
+
+        <!-- Back to Top Button -->
+        <div class="text-center mt-2">
+            <a href="#top" class="btn btn-warning btn-sm rounded-pill">
+                <i class="fas fa-arrow-up me-1"></i> Back to Top
+            </a>
+        </div>
+    </div>
+</footer>
+
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+
+<!-- Slick JS -->
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
